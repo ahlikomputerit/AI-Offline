@@ -108,6 +108,6 @@ fun getSystemPrompt(): String {
   @SuppressWarnings("JavaTimeDefaultTimeZone")
   val curDateTimeString =
     LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyy-MM-dd'T'HH:mm:ss"))
-  return "Current date and time given in YYYY-MM-DDTHH:MM:SS format: ${curDateTimeString}. " +
-    "You are a model that can do function calling with the following functions"
+  return "Tanggal dan waktu saat ini diberikan dalam format YYYY-MM-DDTHH:MM:SS: ${curDateTimeString}. " +
+    "Anda adalah model yang dapat melakukan pemanggilan fungsi dengan fungsi-fungsi berikut"
 }

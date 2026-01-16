@@ -16,206 +16,154 @@
 
 <resources>
   <!-- TODO(jingjin): Add translation support when i18n is ready. -->
-  <string name="app_name" translatable="false">Google AI Edge Gallery</string>
-  <string name="app_name_first_part" translatable="false">Google AI</string>
-  <string name="app_name_second_part" translatable="false">Edge Gallery</string>
-  <string name="app_intro" translatable="false">Explore a world of amazing on-device models from</string>
-  <string name="best_overall" translatable="false">Best overall</string>
+  <string name="app_name" translatable="false">AI Offline</string>
+  <string name="app_name_first_part" translatable="false">AI</string>
+  <string name="app_name_second_part" translatable="false">Offline</string>
+  <string name="app_intro" translatable="false">Jelajahi dunia model on-device yang luar biasa dari</string>
+  <string name="best_overall" translatable="false">Terbaik secara keseluruhan</string>
   <plurals name="model_list_number_of_models_available" translatable="false">
-    <item quantity="one">%d model available</item>
-    <item quantity="other">%d models available</item>
+    <item quantity="one">%d model tersedia</item>
+    <item quantity="other">%d model tersedia</item>
   </plurals>
-  <string name="model_list_recommended_models_title" translatable="false">Recommended models</string>
-  <string name="model_list_imported_models_title" translatable="false">Imported models</string>
-  <string name="model_list_experimental_label" translatable="false">EXPERIMENTAL</string>
-  <string name="model_manager" translatable="false">Model Manager</string>
-  <string name="download" translatable="false">Download</string>
-  <string name="downloaded_size" translatable="false">%1$s downloaded</string>
-  <string name="cancel" translatable="false">Cancel</string>
-  <string name="category_unlabeled" translatable="false">Unlabeled</string>
+  <string name="model_list_recommended_models_title" translatable="false">Model yang direkomendasikan</string>
+  <string name="model_list_imported_models_title" translatable="false">Model yang diimpor</string>
+  <string name="model_list_experimental_label" translatable="false">EKSPERIMENTAL</string>
+  <string name="model_manager" translatable="false">Manajer Model</string>
+  <string name="download" translatable="false">Unduh</string>
+  <string name="downloaded_size" translatable="false">%1$s terunduh</string>
+  <string name="cancel" translatable="false">Batal</string>
+  <string name="category_unlabeled" translatable="false">Tanpa Label</string>
   <string name="category_llm" translatable="false">LLM</string>
-  <string name="category_agents" translatable="false">Agents</string>
-  <string name="category_classical_ml" translatable="false">Classical ML</string>
-  <string name="category_experimental" translatable="false">Experimental</string>
-  <string name="checking_access" translatable="false">Checking access...</string>
-  <string name="ok" translatable="false">OK</string>
-  <string name="close" translatable="false">Close</string>
-  <string name="error" translatable="false">Error</string>
-  <string name="confirm_delete_model_dialog_title" translatable="false">Delete download</string>
-  <string name="confirm_delete_model_dialog_content" translatable="false">Are you sure you want to delete the downloaded model \"%s\"?</string>
-  <string name="conversation_reset_message" translatable="false">Conversation was reset</string>
-  <string name="engin_reset_message" translatable="false">Engine was reset</string>
-  <string name="notification_title_success" translatable="false">Model download succeeded</string>
-  <string name="notification_content_success" translatable="false">Model \"%s\" has been downloaded</string>
-  <string name="notification_title_fail" translatable="false">Model download failed</string>
-  <string name="notification_content_fail" translatable="false">Failed to download model \"%s\"</string>
-  <string name="chat_textinput_placeholder" translatable="false">Type message…</string>
-  <string name="chat_you" translatable="false">You</string>
+  <string name="category_agents" translatable="false">Agen</string>
+  <string name="category_classical_ml" translatable="false">ML Klasik</string>
+  <string name="category_experimental" translatable="false">Eksperimental</string>
+  <string name="checking_access" translatable="false">Memeriksa akses...</string>
+  <string name="ok" translatable="false">OKE</string>
+  <string name="close" translatable="false">Tutup</string>
+  <string name="error" translatable="false">Kesalahan</string>
+  <string name="confirm_delete_model_dialog_title" translatable="false">Hapus unduhan</string>
+  <string name="confirm_delete_model_dialog_content" translatable="false">Apakah Anda yakin ingin menghapus model yang diunduh \"%s\"?</string>
+  <string name="conversation_reset_message" translatable="false">Percakapan telah diatur ulang</string>
+  <string name="engin_reset_message" translatable="false">Mesin telah diatur ulang</string>
+  <string name="notification_title_success" translatable="false">Unduhan model berhasil</string>
+  <string name="notification_content_success" translatable="false">Model \"%s\" telah diunduh</string>
+  <string name="notification_title_fail" translatable="false">Unduhan model gagal</string>
+  <string name="notification_content_fail" translatable="false">Gagal mengunduh model \"%s\"</string>
+  <string name="chat_textinput_placeholder" translatable="false">Ketik pesan…</string>
+  <string name="chat_you" translatable="false">Anda</string>
   <string name="chat_llm_agent_name" translatable="false">LLM</string>
-  <string name="chat_agent_agent_name" translatable="false">Agent</string>
+  <string name="chat_agent_agent_name" translatable="false">Agen</string>
   <string name="chat_generic_agent_name" translatable="false">Model</string>
-  <string name="chat_generic_result_name" translatable="false">Result</string>
-  <string name="learn_more" translatable="false">Learn more</string>
-  <string name="litert_community_label" translatable="false">LiteRT community</string>
-  <string name="loading_model_list" translatable="false">Loading model list...</string>
-  <string name="memory_warning_title" translatable="false">Memory Warning</string>
-  <string name="memory_warning_content" translatable="false">The model you\'ve selected may exceed your device\'s memory, which can cause the app to crash. For the best experience, we recommend trying a smaller model.</string>
-  <string name="memory_warning_proceed_anyway" translatable="false">Proceed anyway</string>
-  <string name="model_not_downloaded_msg" translatable="false">Model not downloaded yet</string>
-  <string name="model_is_initializing_msg" translatable="false">Initializing model…</string>
-  <string name="reset" translatable="false">Reset</string>
-  <string name="reset_note" translatable="false">Tapping \"Reset\" will reset LiteRT-LM engine only. The game progress won\'t be affected.</string>
-  <string name="resetting_engine" translatable="false">Resetting engine...</string>
-  <string name="reinitializing_description" translatable="false">The game progress won\'t be affected</string>
-  <string name="settings_dialog_tos_title" translatable="false">Terms of services</string>
-  <string name="text_input_placeholder_text_classification" translatable="false">Type movie review to classify…</string>
-  <string name="text_image_generation_text_field_placeholder" translatable="false">Type prompt…</string>
-  <string name="text_input_placeholder_llm_chat" translatable="false">Type prompt…</string>
-  <string name="tos_dialog_title" translatable="false">Welcome to Google AI Edge Gallery</string>
-  <string name="tos_dialog_view_accept_button_label" translatable="false">Accept &amp; Continue</string>
-  <string name="try_it" translatable="false">Try it</string>
-  <string name="run_again" translatable="false">Run again</string>
-  <string name="benchmark" translatable="false">Run benchmark</string>
-  <string name="warming_up" translatable="false">warming up…</string>
-  <string name="running" translatable="false">running</string>
-  <string name="enter_instruction" translatable="false">Enter instruction</string>
-  <string name="invalid_response" translatable="false">Invalid response</string>
-  <string name="hold_down_to_talk" translatable="false">Hold to talk</string>
-  <string name="release_to_send" translatable="false">Release to send</string>
-  <string name="slide_up_to_cancel" translatable="false">Slide up to cancel</string>
-  <string name="listening" translatable="false">Listening...</string>
-  <string name="grant_record_audio_permission" translatable="false">Grant record audio permission</string>
-  <string name="unsupported_action" translatable="false">Unsupported action</string>
-  <string name="flashlight_on_message" translatable="false">I\'ve turned on the flashlight.</string>
-  <string name="flashlight_off_message" translatable="false">I\'ve turned off the flashlight.</string>
-  <string name="set_screen_brightness_message" translatable="false">I\'ve set the screen brightness to %1$d%%.</string>
-  <string name="set_timer_message" translatable="false">Setting the timer for %1$d seconds.</string>
-  <string name="add_calendar_event_message" translatable="false">Adding \"Team meeting (10AM-11AM)\" to your calendar.</string>
-  <string name="take_picture_message" translatable="false">Opening the camera app.</string>
-  <string name="mobile_actions_title" translatable="false">Mobile Actions</string>
-  <string name="mobile_actions_description" translatable="false">Control your device with simple commands</string>
-  <string name="mobile_actions_supported_actions" translatable="false">Supported sample actions:</string>
-  <string name="mobile_actions_tab_model_response" translatable="false">Model response</string>
-  <string name="mobile_actions_tab_function_called" translatable="false">Function(s) called</string>
-  <string name="conversation_history" translatable="false">Conversation History</string>
-  <string name="warning_no_function_call" translatable="false">No function recognized</string>
-  <string name="snackbar_no_function_call" translatable="false">No function recognized</string>
-  <string name="unknown_error" translatable="false">Unknown error</string>
+  <string name="chat_generic_result_name" translatable="false">Hasil</string>
+  <string name="learn_more" translatable="false">Pelajari lebih lanjut</string>
+  <string name="litert_community_label" translatable="false">Komunitas LiteRT</string>
+  <string name="loading_model_list" translatable="false">Memuat daftar model...</string>
+  <string name="memory_warning_title" translatable="false">Peringatan Memori</string>
+  <string name="memory_warning_content" translatable="false">Model yang Anda pilih mungkin melebihi memori perangkat Anda, yang dapat menyebabkan aplikasi mogok. Untuk pengalaman terbaik, kami merekomendasikan mencoba model yang lebih kecil.</string>
+  <string name="memory_warning_proceed_anyway" translatable="false">Tetap lanjutkan</string>
+  <string name="model_not_downloaded_msg" translatable="false">Model belum diunduh</string>
+  <string name="model_is_initializing_msg" translatable="false">Menginisialisasi model…</string>
+  <string name="reset" translatable="false">Atur Ulang</string>
+  <string name="reset_note" translatable="false">Mengetuk \"Atur Ulang\" hanya akan mengatur ulang mesin LiteRT-LM. Kemajuan permainan tidak akan terpengaruh.</string>
+  <string name="resetting_engine" translatable="false">Mengatur ulang mesin...</string>
+  <string name="reinitializing_description" translatable="false">Kemajuan permainan tidak akan terpengaruh</string>
+  <string name="settings_dialog_tos_title" translatable="false">Ketentuan layanan</string>
+  <string name="text_input_placeholder_text_classification" translatable="false">Ketik ulasan film untuk diklasifikasi…</string>
+  <string name="text_image_generation_text_field_placeholder" translatable="false">Ketik perintah…</string>
+  <string name="text_input_placeholder_llm_chat" translatable="false">Ketik perintah…</string>
+  <string name="tos_dialog_title" translatable="false">Selamat Datang di AI Offline</string>
+  <string name="tos_dialog_view_accept_button_label" translatable="false">Terima &amp; Lanjutkan</string>
+  <string name="try_it" translatable="false">Coba</string>
+  <string name="run_again" translatable="false">Jalankan lagi</string>
+  <string name="benchmark" translatable="false">Jalankan benchmark</string>
+  <string name="warming_up" translatable="false">pemanasan…</string>
+  <string name="running" translatable="false">berjalan</string>
+  <string name="enter_instruction" translatable="false">Masukkan instruksi</string>
+  <string name="invalid_response" translatable="false">Respons tidak valid</string>
+  <string name="hold_down_to_talk" translatable="false">Tahan untuk bicara</string>
+  <string name="release_to_send" translatable="false">Lepaskan untuk mengirim</string>
+  <string name="slide_up_to_cancel" translatable="false">Geser ke atas untuk batal</string>
+  <string name="listening" translatable="false">Mendengarkan...</string>
+  <string name="grant_record_audio_permission" translatable="false">Berikan izin rekam audio</string>
+  <string name="unsupported_action" translatable="false">Tindakan tidak didukung</string>
+  <string name="flashlight_on_message" translatable="false">Saya telah menyalakan senter.</string>
+  <string name="flashlight_off_message" translatable="false">Saya telah mematikan senter.</string>
+  <string name="set_screen_brightness_message" translatable="false">Saya telah mengatur kecerahan layar ke %1$d%%.</string>
+  <string name="set_timer_message" translatable="false">Mengatur timer selama %1$d detik.</string>
+  <string name="add_calendar_event_message" translatable="false">Menambahkan \"Rapat tim (10AM-11AM)\" ke kalender Anda.</string>
+  <string name="take_picture_message" translatable="false">Membuka aplikasi kamera.</string>
+  <string name="mobile_actions_title" translatable="false">Aksi Mobile</string>
+  <string name="mobile_actions_description" translatable="false">Kontrol perangkat Anda dengan perintah sederhana</string>
+  <string name="mobile_actions_supported_actions" translatable="false">Aksi contoh yang didukung:</string>
+  <string name="mobile_actions_tab_model_response" translatable="false">Respons model</string>
+  <string name="mobile_actions_tab_function_called" translatable="false">Fungsi yang dipanggil</string>
+  <string name="conversation_history" translatable="false">Riwayat Percakapan</string>
+  <string name="warning_no_function_call" translatable="false">Tidak ada fungsi yang dikenali</string>
+  <string name="snackbar_no_function_call" translatable="false">Tidak ada fungsi yang dikenali</string>
+  <string name="unknown_error" translatable="false">Kesalahan tidak dikenal</string>
 
-  <string name="function_name" translatable="false">Function name</string>
+  <string name="function_name" translatable="false">Nama fungsi</string>
   <plurals name="parameter" translatable="false">
     <item quantity="one">Parameter</item>
-    <item quantity="other">Parameters</item>
+    <item quantity="other">Parameter</item>
   </plurals>
-  <string name="prompt_template_label_flash_on_off" translatable="false">Turn flashlight on/off</string>
-  <string name="prompt_template_label_flash_on" translatable="false">Flashlight on</string>
-  <string name="prompt_template_label_flash_off" translatable="false">Flashlight off</string>
-  <string name="prompt_template_label_create_contact" translatable="false">Create contact</string>
-  <string name="prompt_template_label_send_email" translatable="false">Send email</string>
-  <string name="prompt_template_label_create_calendar_event" translatable="false">Create calendar event</string>
-  <string name="prompt_template_label_show_location_on_map" translatable="false">Show location on map</string>
-  <string name="prompt_template_label_open_wifi_settings" translatable="false">Open WIFI settings</string>
+  <string name="prompt_template_label_flash_on_off" translatable="false">Nyalakan/matikan senter</string>
+  <string name="prompt_template_label_flash_on" translatable="false">Senter nyala</string>
+  <string name="prompt_template_label_flash_off" translatable="false">Senter mati</string>
+  <string name="prompt_template_label_create_contact" translatable="false">Buat kontak</string>
+  <string name="prompt_template_label_send_email" translatable="false">Kirim email</string>
+  <string name="prompt_template_label_create_calendar_event" translatable="false">Buat acara kalender</string>
+  <string name="prompt_template_label_show_location_on_map" translatable="false">Tampilkan lokasi di peta</string>
+  <string name="prompt_template_label_open_wifi_settings" translatable="false">Buka pengaturan WIFI</string>
 
   <!-- Strings for MobileActionsChallengeDialog -->
-  <string name="mobile_actions_challenge_title" translatable="false">Mobile Actions Finetune Challenge</string>
-  <string name="mobile_actions_challenge_subtitle" translatable="false">Build it to play it!</string>
-  <string name="mobile_actions_challenge_description" translatable="false">This demo is locked. To unlock the Mobile Actions agent, you need to compile the model yourself using our open-source recipe.</string>
-  <string name="mobile_actions_challenge_instructions_title" translatable="false">Instructions:</string>
-  <string name="mobile_actions_challenge_instruction_1" translatable="false">1. <![CDATA[<b>On your computer</b>]]>, open <![CDATA[<a href="https://ai.google.dev/gemma/docs/mobile-actions">this guide</a>]]></string>
-  <string name="mobile_actions_challenge_instruction_2" translatable="false">2. Follow the instructions to fine tune the model and convert it to .litertlm format.</string>
-  <string name="mobile_actions_challenge_instruction_3" translatable="false">3. Transfer the file to this phone.</string>
-  <string name="mobile_actions_challenge_instruction_4" translatable="false">4. Tap <![CDATA[<b>Load Model</b>]]> below to unlock the demo.</string>
-  <string name="mobile_actions_challenge_email_colab" translatable="false">Email guide to myself</string>
-  <string name="mobile_actions_challenge_load_model" translatable="false">Load Model</string>
+  <string name="mobile_actions_challenge_title" translatable="false">Tantangan Finetune Aksi Mobile</string>
+  <string name="mobile_actions_challenge_subtitle" translatable="false">Bangun untuk memainkannya!</string>
+  <string name="mobile_actions_challenge_description" translatable="false">Demo ini terkunci. Untuk membuka agen Aksi Mobile, Anda perlu mengompilasi model sendiri menggunakan resep sumber terbuka kami.</string>
+  <string name="mobile_actions_challenge_instructions_title" translatable="false">Instruksi:</string>
+  <string name="mobile_actions_challenge_instruction_1" translatable="false">1. <![CDATA[<b>Di komputer Anda</b>]]>, buka <![CDATA[<a href="https://ai.google.dev/gemma/docs/mobile-actions">panduan ini</a>]]></string>
+  <string name="mobile_actions_challenge_instruction_2" translatable="false">2. Ikuti instruksi untuk melakukan fine tune pada model dan konversikan ke format .litertlm.</string>
+  <string name="mobile_actions_challenge_instruction_3" translatable="false">3. Transfer file ke ponsel ini.</string>
+  <string name="mobile_actions_challenge_instruction_4" translatable="false">4. Ketuk <![CDATA[<b>Muat Model</b>]]> di bawah untuk membuka demo.</string>
+  <string name="mobile_actions_challenge_email_colab" translatable="false">Kirim panduan ke email saya</string>
+  <string name="mobile_actions_challenge_load_model" translatable="false">Muat Model</string>
 
   <!-- The following entries are for accessibility -->
 
   <!-- Content description spoken when the "import model" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_import_model_button">Import model</string>
+  <string name="cd_import_model_button">Impor model</string>
   <!-- Content description spoken when the task card is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_task_card">%1$s task with %2$d models</string>
+  <string name="cd_task_card">%1$s tugas dengan %2$d model</string>
   <!-- Content description spoken when the error icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_error">Error</string>
+  <string name="cd_error">Kesalahan</string>
   <!-- Content description spoken when the "import model from local file" button is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_import_model_from_local_file_button">Import model from local file</string>
+  <string name="cd_import_model_from_local_file_button">Impor model dari file lokal</string>
   <!-- Content description spoken when the back arrow icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_navigate_back_icon">Go back</string>
+  <string name="cd_navigate_back_icon">Kembali</string>
   <!-- Content description spoken when the settings icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_app_settings_icon">Settings</string>
+  <string name="cd_app_settings_icon">Pengaturan</string>
   <!-- Content description spoken when the done icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_done_icon">Done</string>
+  <string name="cd_done_icon">Selesai</string>
   <!-- Content description spoken when the collapse icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_collapse_icon">Collapse</string>
+  <string name="cd_collapse_icon">Ciutkan</string>
   <!-- Content description spoken when the expand icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_expand_icon">Expand</string>
+  <string name="cd_expand_icon">Perluas</string>
   <!-- Content description spoken when the stop icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_stop_icon">Stop</string>
+  <string name="cd_stop_icon">Berhenti</string>
   <!-- Content description spoken when the delete icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_delete_icon">Delete</string>
+  <string name="cd_delete_icon">Hapus</string>
   <!-- Content description spoken when the close icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_close_icon">Close</string>
+  <string name="cd_close_icon">Tutup</string>
   <!-- Content description spoken when the selected icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_selected_icon">Selected</string>
+  <string name="cd_selected_icon">Terpilih</string>
   <!-- Content description spoken when the "model settings" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_model_settings_icon">Model settings</string>
+  <string name="cd_model_settings_icon">Pengaturan model</string>
   <!-- Content description spoken when the "reset session" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_reset_session_icon">Reset session</string>
+  <string name="cd_reset_session_icon">Atur ulang sesi</string>
   <!-- Content description spoken when the "model picker chip" is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_change_model">Current model is %1$s. Tap to change model.</string>
+  <string name="cd_change_model">Model saat ini adalah %1$s. Ketuk untuk mengubah model.</string>
   <!-- Content description spoken when the "close image viewer" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_close_image_viewer_icon">Close image viewer</string>
+  <string name="cd_close_image_viewer_icon">Tutup penampil gambar</string>
   <!-- Content description spoken when the "copy to clipboard" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_copy_to_clipboard_icon">Copy to clipboard</string>
-  <!-- Content description spoken when the "prompt input" text field is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_prompt_input_text_field">Prompt input</string>
-  <!-- Content description spoken when the "send prompt" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_send_prompt_icon">Send prompt</string>
-  <!-- Content description spoken when the "model response" text is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_model_response_text">Model response text</string>
-  <!-- Content description spoken when the "clear input history" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_clear_input_history_icon">Clear input history</string>
-  <!-- Content description spoken when the "delete input history entry" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_delete_input_history_entry_icon">Delete input history entry</string>
-  <!-- Content description spoken when the "content input field" is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_content_input_field">Content input</string>
-  <!-- Content description spoken when the "add example prompt" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_add_example_prompt_icon">Add example prompt</string>
-  <!-- Content description spoken when the image thumbnail is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_image_thumbnail">Image thumbnail</string>
-  <!-- Content description spoken when an user image is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_user_image">User image %1$d</string>
-  <!-- Content description spoken when an user image in a group is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_user_image_in_group">User image %1$d of %2$d</string>
-  <!-- Content description spoken when the "add content" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_add_content_icon">Add content</string>
-  <!-- Content description spoken when the "camera shutter" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_camera_shutter_icon">Camera shutter</string>
-  <!-- Content description spoken when the "toggle front or back camera" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_toggle_front_back_camera_icon">Toggle front or back camera</string>
-  <!-- Content description spoken when the "play audio" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_play_audio_icon">Play audio</string>
-  <!-- Content description spoken when the "stop playback" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_stop_playback_icon">Stop playback</string>
-  <!-- Content description spoken when the "send audio clip" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_send_audio_clip_icon">Send audio clip</string>
-  <!-- Content description spoken when the "start recording" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_start_recording">Start recording</string>
-  <!-- Content description spoken when the "downloaded" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_downloaded_icon">Downloaded</string>
-  <!-- Content description spoken when the "not downloaded" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_not_downloaded_icon">Not downloaded</string>
-  <!-- Content description spoken when the "downloading" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_downloading_icon">Downloading</string>
-  <!-- Content description spoken when the "download failed" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_download_failed_icon">Download failed</string>
-  <!-- Content description spoken when the "download failed" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_chat_panel">Chat panel</string>
-  <!-- Content description spoken when the "switch to keyboard" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_switch_to_keyboard">Switch to keyboard</string>
-  <!-- Content description spoken when the "switch to voice" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_switch_to_voice">Switch to voice</string>
-  <!-- Content description spoken when the "show history" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_show_history">Show history</string>
-  <!-- Content description spoken when the "more options" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_more_options">More options</string>
+  <string name="cd_copy_to_clipboard_icon">Salin ke papan klip</string>
 </resources>

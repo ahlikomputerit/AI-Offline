@@ -138,33 +138,33 @@ private val PROMPT_TEMPLATES =
   listOf(
     PromptTemplate(
       labelResId = R.string.prompt_template_label_flash_on,
-      prompt = "Turn on flashlight",
+      prompt = "Nyalakan senter",
     ),
     PromptTemplate(
       labelResId = R.string.prompt_template_label_flash_off,
-      prompt = "Turn off flashlight",
+      prompt = "Matikan senter",
     ),
     PromptTemplate(
       labelResId = R.string.prompt_template_label_create_contact,
       prompt =
-        "Create contact John Doe with email address jd@example.com and phone number 123 456 7890.",
+        "Buat kontak John Doe dengan alamat email jd@example.com dan nomor telepon 123 456 7890.",
     ),
     PromptTemplate(
       labelResId = R.string.prompt_template_label_send_email,
       prompt =
-        "Send an email to jd@example.com with subject \"Meeting\" and body \"Hi John, let's meet at 3pm tomorrow.\"",
+        "Kirim email ke jd@example.com dengan subjek \"Rapat\" dan isi \"Hai John, mari bertemu jam 3 sore besok.\"",
     ),
     PromptTemplate(
       labelResId = R.string.prompt_template_label_create_calendar_event,
-      prompt = "Create a calendar event at 2:30pm tomorrow for \"team meeting\"",
+      prompt = "Buat acara kalender jam 2:30 siang besok untuk \"rapat tim\"",
     ),
     PromptTemplate(
       labelResId = R.string.prompt_template_label_show_location_on_map,
-      prompt = "Show Googleplex on map",
+      prompt = "Tampilkan Googleplex di peta",
     ),
     PromptTemplate(
       labelResId = R.string.prompt_template_label_open_wifi_settings,
-      prompt = "Open WIFI settings",
+      prompt = "Buka pengaturan WIFI",
     ),
   )
 

@@ -28,11 +28,11 @@ plugins {
 }
 
 android {
-  namespace = "com.google.ai.edge.gallery"
+  namespace = "com.ai.offline"
   compileSdk = 35
 
   defaultConfig {
-    applicationId = "com.google.aiedge.gallery"
+    applicationId = "com.ai.offline"
     minSdk = 31
     targetSdk = 35
     versionCode = 17
